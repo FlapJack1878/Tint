@@ -1,0 +1,18 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091" },
+    "version": "v1.0.0",
+    "id": "local.private-tint",
+    "name": "Private Tint",
+    "developer": "local",
+    "description": "A colour tint that you can see but screen capture can't.",
+    "settings": {
+        "enabled": { "type": "bool", "name": "Enable Tint", "default": true },
+        "tint-color": { "type": "color", "name": "Tint Colour", "description": "Has a hex input.", "default": "#ff0000" },
+        "opacity": {
+            "type": "int", "name": "Opacity (%)", "description": "100 covers the whole game. Press F8 to turn the tint off or on.", "default": 20,
+            "min": 0, "max": 100,
+            "control": { "slider": true }
+        }
+    }
+}
